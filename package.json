@@ -1,0 +1,12 @@
+{
+  "name": "buzz-github-linkify",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "check": "node --check plugin.js"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.jtsternberg.github-linkify",
+  "name": "GitHub Linkify",
+  "apiVersion": 1,
+  "description": "Links owner/repo#123, alias#123 and, only with a default set, bare #123 to GitHub issues in message text.",
+  "discovery": {
+    "category": "developer-tools-and-integrations",
+    "tags": ["GitHub", "Links", "Issues"]
+  }
+}
